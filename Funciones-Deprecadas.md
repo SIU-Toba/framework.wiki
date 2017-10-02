@@ -5,5 +5,5 @@ Aquí se listan las funciones deprecadas del framework y su guía de reemplazo p
 ***
 * [encriptar_con_sal](https://github.com/SIU-Toba/framework/wiki/Encriptar-con-sal)
 * [get_salt](https://github.com/SIU-Toba/framework/wiki/Get-salt)
-* [toba_encriptador::cifrar](https://github.com/SIU-Toba/framework/wiki/Funciones-Deprecadas/encriptador_cifrar)
-* [toba_encriptador::descifrar](https://github.com/SIU-Toba/framework/wiki/Funciones-Deprecadas/encriptador_descifrar)
+* [toba_encriptador::cifrar](https://github.com/SIU-Toba/framework/wiki/toba_encriptador-cifrar)
+* [toba_encriptador::descifrar](https://github.com/SIU-Toba/framework/wiki/toba_encriptador-descifrar)
