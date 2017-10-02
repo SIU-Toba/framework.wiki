@@ -17,6 +17,6 @@ $hash2 = $hasher->get_hash_verificador($string2, $string1);
 $nombre_file1 = 'temp_' . bin2hex(random_bytes(15));
 // o alternativamente
 $hasher = new toba_hash();
-$temp_2 = 'temporal' . $hasher->hash($id_form . bin2hex(random_bytes(5)););
+$temp_2 = 'temporal' . $hasher->hash($id_form . bin2hex(random_bytes(5)));
 ```
 A partir de la versión 3.1.0 la invocación a la función generará una excepción, por lo que se aconseja se reemplace su uso.
