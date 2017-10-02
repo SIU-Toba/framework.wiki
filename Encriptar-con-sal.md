@@ -1,4 +1,4 @@
-### encriptar_con_sal
+
 La función _encriptar_con_sal_ se usó durante mucho tiempo para enmascarar las diversas alternativas para el hasheo de passwords, el hecho de mantener compatibilidad hacia atrás fue permitiendo que los sistemas continúaran haciendo uso de funciones obsoletas, las cuales planteaban un dilema de seguridad.
 
 Por esta razón y debido a que su nombre no se condice con su funcionalidad real, es que se decidió hacer más visible el mecanismo utilizado y en el mismo paso, terminar con la compatibilidad que permite seguir haciendo uso de funciones inseguras. Debido a esto último, los passwords que se mantuvieron hasheados con las funciones obsoletas no son compatibles con la nueva forma y por tanto requerirán de su cambio por parte del usuario final para adecuarlos al nuevo método.
