@@ -1,4 +1,4 @@
-## toba_encriptador::descifrar
+## toba_encriptador::descifrar (WIP)
 
 La función _toba_encriptador::descifrar_ se uso como contraparte de la función _cifrar_, permitiendo recuperar en texto plano los datos cifrados.
 
