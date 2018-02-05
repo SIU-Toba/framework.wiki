@@ -18,7 +18,7 @@ A partir de versión 3.0.11:
 ```
 En este caso no se recurre al metodo _descifrar_para_web_, ya que los valores obtenidos desde $_GET ya vienen sin la codificacion para URL. El método _descifrar_para_web_ únicamente debe usarse cuando se garantiza que los datos aún se encuentran codificados para URL, esto es.. si no se obtienen de los superglobals mencionados anteriormente.
 
-* Para realizar el cifrado para **almacenamiento**
+* Para realizar el descifrado desde **almacenamiento**
 
 Hasta el momento:
 ```php
