@@ -1,4 +1,4 @@
-## toba_encriptador::descifrar (WIP)
+## toba_encriptador::descifrar
 
 La función _toba_encriptador::descifrar_ se uso como contraparte de la función [_cifrar_](https://github.com/SIU-Toba/framework/wiki/toba_encriptador-cifrar), permitiendo recuperar en texto plano los datos cifrados.
 
@@ -30,10 +30,4 @@ A partir de versión 3.0.11:
     $texto = toba::encriptador()->desencriptar($texto_cifrado, $clave[$indice_clave]);
 ```
 
-Cabe aclarar que el mecanismo por el cual se cifran o encriptan los datos con los nuevos métodos, no es compatible hacia atrás, por lo tanto en caso de requerir una migración de datos cifrados que se encuentren almacenados, correspondería lo siguiente:
-
-```php
-    $encriptador = toba::encriptador();
-    $texto_plano = $encriptador->descifrar($texto_cifrado, $indice_clave);
-    $texto_nuevo = $encriptador->encriptar($texto_plano, $clave_nueva);
-```
+Cabe aclarar que el mecanismo por el cual se cifran o encriptan los datos con los nuevos métodos, no es compatible hacia atrás, por lo que se recomienda leer la función [_cifrar_](https://github.com/SIU-Toba/framework/wiki/toba_encriptador-cifrar) para llevar a cabo la migración de los mismos
