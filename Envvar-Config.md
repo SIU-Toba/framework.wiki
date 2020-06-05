@@ -48,7 +48,7 @@ En el caso de los clientes REST, la situación es similar en algún punto.. ya q
 Para no tener que recurrir a agregar dichos archivos de manera dinámica, es que podemos definir los datos para consumir el WS en una variable de entorno con el siguiente formato.
 
 ```
-CREDENCIALES_API_BASIC_IDWEBSERVICE='["usr_id", "usr_pwd", "url_ws"]'
+CREDENCIALES_API_BASIC_IDWEBSERVICE='[["usr_id", "usr_pwd", "url_ws"]]'
 ```
 
 Como el mecanismo de autenticación lo define cada WS, por el momento esta opción solo esta disponible para la autenticación _basic_.
