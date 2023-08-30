@@ -54,3 +54,17 @@ CREDENCIALES_API_BASIC_IDWEBSERVICE='[["usr_id", "usr_pwd", "url_ws"]]'
 Como el mecanismo de autenticación lo define cada WS, por el momento esta opción solo esta disponible para la autenticación _basic_.
 
 Estos mecanismos "comprimidos" para Web Services se encuentran disponibles a partir de la versión 3.3.6 de SIU-Toba.
+
+### Para Toba 3.4+
+
+A partir de la version v3.4.0 de Toba es posible agregar un componente extra en la configuración del cliente. 
+
+Dicho componente representa la versión de la API que se quiere consumir, de esta forma se separa la URL del host que provee la API de la versión de la misma.
+
+Este dato puede ser recuperado por el cliente invocando el metodo `toba_servicio_web_cliente_rest::get_datos_conexion(ID_SERVICIO)` en caso de necesitar realizar chequeos de compatibilidad que determinen la porcion de codigo a ejecutarse.
+
+De esta forma, la configuración en formato comprimido quedaria de la siguiente manera:
+
+```
+CREDENCIALES_API_BASIC_IDWEBSERVICE='[["usr_id", "usr_pwd", "url_ws", "version_ws"]]'
+```
