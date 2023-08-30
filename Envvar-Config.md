@@ -68,3 +68,9 @@ De esta forma, la configuración en formato comprimido quedaria de la siguiente 
 ```
 CREDENCIALES_API_BASIC_IDWEBSERVICE='[["usr_id", "usr_pwd", "url_ws", "version_ws"]]'
 ```
+
+La URL final de impacto del servicio se generara haciendo uso de los ultimos 2 componentes (si se encuentran presentes), esto es `url_ws` y el valor correspondiente al indice principal de `version_ws` (o major version):
+
+```ini
+to = url_ws[/v(major-value)]
+```
